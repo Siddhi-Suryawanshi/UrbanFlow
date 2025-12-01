@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "821496259234",
+    "project_id": "urban-flow-7f544",
+    "storage_bucket": "urban-flow-7f544.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821496259234:android:4da011687aeb4d21c0adfb",
+        "android_client_info": {
+          "package_name": "com.example.urbanflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2IStSfAq0_a3N9oUNI988FoAx6JwIV8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
